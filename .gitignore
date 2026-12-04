@@ -1,0 +1,11 @@
+.venv/
+venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+allure-results/
+allure-report/
+reports/
+screenshots/
+.DS_Store
